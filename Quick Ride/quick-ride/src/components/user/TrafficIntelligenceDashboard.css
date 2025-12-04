@@ -1,0 +1,263 @@
+/* Traffic Intelligence Dashboard Styles */
+.traffic-intelligence-dashboard {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.traffic-intelligence-dashboard .card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.traffic-intelligence-dashboard .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.traffic-intelligence-dashboard .alert {
+  border-radius: 8px;
+  border: none;
+}
+
+.traffic-intelligence-dashboard .badge {
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.traffic-intelligence-dashboard .btn {
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.traffic-intelligence-dashboard .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Traffic level indicators */
+.traffic-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.traffic-indicator .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.traffic-indicator .dot.heavy {
+  background-color: #dc3545;
+  box-shadow: 0 0 8px rgba(220, 53, 69, 0.5);
+}
+
+.traffic-indicator .dot.moderate {
+  background-color: #ffc107;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.5);
+}
+
+.traffic-indicator .dot.light {
+  background-color: #28a745;
+  box-shadow: 0 0 8px rgba(40, 167, 69, 0.5);
+}
+
+/* Alert animations */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.traffic-intelligence-dashboard .alert-danger {
+  animation: pulse 2s infinite;
+}
+
+/* Route cards */
+.route-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.route-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #007bff, #28a745);
+}
+
+.route-card.selected {
+  border-color: #007bff !important;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25) !important;
+}
+
+/* Chart customizations */
+.traffic-intelligence-dashboard .recharts-cartesian-axis-tick-value {
+  font-size: 12px;
+  fill: #6c757d;
+}
+
+.traffic-intelligence-dashboard .recharts-tooltip-wrapper {
+  outline: none;
+}
+
+.traffic-intelligence-dashboard .recharts-default-tooltip {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid #dee2e6 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Progress bars */
+.traffic-intelligence-dashboard .progress {
+  height: 8px;
+  border-radius: 4px;
+}
+
+.traffic-intelligence-dashboard .progress-bar {
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+/* Time slot recommendations */
+.time-slot-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+}
+
+.time-slot-card:hover {
+  background: linear-gradient(135deg, #e9ecef 0%, #dee2e6 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.time-slot-card.best {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  border-color: #c3e6cb;
+}
+
+.time-slot-card.best::before {
+  content: '⭐';
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .traffic-intelligence-dashboard .card-body {
+    padding: 1rem;
+  }
+
+  .traffic-intelligence-dashboard .btn {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .traffic-intelligence-dashboard h6 {
+    font-size: 1rem;
+  }
+
+  .traffic-intelligence-dashboard .badge {
+    font-size: 0.7rem;
+  }
+}
+
+/* Loading spinner customization */
+.traffic-intelligence-dashboard .spinner-border {
+  width: 3rem;
+  height: 3rem;
+  border-width: 0.25em;
+}
+
+/* Modal customizations */
+.traffic-intelligence-dashboard .modal-content {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.traffic-intelligence-dashboard .modal-header {
+  border-bottom: 1px solid #e9ecef;
+  border-radius: 12px 12px 0 0;
+}
+
+.traffic-intelligence-dashboard .modal-footer {
+  border-top: 1px solid #e9ecef;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Table customizations */
+.traffic-intelligence-dashboard .table th {
+  border-top: none;
+  font-weight: 600;
+  color: #495057;
+  font-size: 0.875rem;
+}
+
+.traffic-intelligence-dashboard .table td {
+  vertical-align: middle;
+  font-size: 0.875rem;
+}
+
+/* Custom scrollbar for scrollable areas */
+.traffic-intelligence-dashboard .overflow-auto::-webkit-scrollbar {
+  width: 6px;
+}
+
+.traffic-intelligence-dashboard .overflow-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.traffic-intelligence-dashboard .overflow-auto::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.traffic-intelligence-dashboard .overflow-auto::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Icon animations */
+.traffic-intelligence-dashboard .fa-icon-pulse {
+  animation: fa-pulse 2s infinite;
+}
+
+@keyframes fa-pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Congestion level indicators */
+.congestion-level {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.congestion-level.low {
+  background-color: #28a745;
+}
+
+.congestion-level.moderate {
+  background-color: #ffc107;
+}
+
+.congestion-level.high {
+  background-color: #dc3545;
+}
+
+.congestion-level.severe {
+  background-color: #6f42c1;
+}

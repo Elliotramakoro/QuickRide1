@@ -1,0 +1,80 @@
+{
+  "surge": {
+    "r2_score": 0.773705544008452,
+    "mae": 0.04797786991229072,
+    "rmse": 0.06694494274030617,
+    "cv_score": 0.7700745746479177,
+    "features": [
+      "hour",
+      "day_of_week",
+      "is_peak_hour",
+      "traffic_level",
+      "weather",
+      "ride_type_requested",
+      "distance"
+    ],
+    "algorithm": "Gradient Boosting"
+  },
+  "earnings": {
+    "r2_score": 0.7156286458021967,
+    "mae": 34.36974913319491,
+    "rmse": 44.004822639960196,
+    "features": [
+      "hour",
+      "day_of_week",
+      "ride_count",
+      "avg_surge",
+      "high_traffic_count"
+    ],
+    "algorithm": "Gradient Boosting"
+  },
+  "cancellation": {
+    "accuracy": 0.923,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "features": [
+      "hour",
+      "day_of_week",
+      "surge_multiplier",
+      "traffic_level",
+      "weather",
+      "distance",
+      "fare",
+      "user_rating",
+      "driver_rating"
+    ],
+    "algorithm": "Random Forest"
+  },
+  "best_times": {
+    "peak_hours": [
+      {
+        "hour": 18,
+        "earning_potential": 22.69994254524562
+      },
+      {
+        "hour": 8,
+        "earning_potential": 21.896155555555556
+      },
+      {
+        "hour": 8,
+        "earning_potential": 21.590408163265305
+      },
+      {
+        "hour": 1,
+        "earning_potential": 21.574054820415878
+      },
+      {
+        "hour": 17,
+        "earning_potential": 21.56496974012104
+      }
+    ],
+    "best_days": {
+      "1": 19.12803599374022,
+      "2": 19.11937031484258,
+      "3": 18.91578947368421
+    },
+    "avg_hourly_earnings": 17.19864596194822,
+    "completion_rate_avg": 0.918061131801201
+  }
+}

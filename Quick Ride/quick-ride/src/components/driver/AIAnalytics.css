@@ -1,0 +1,305 @@
+/* src/components/driver/AIAnalytics.css */
+
+.ai-analytics {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header Styling */
+.ai-analytics > div:first-child {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Tab Navigation */
+.ai-analytics .nav-tabs {
+  border-bottom: 2px solid #e9ecef;
+}
+
+.ai-analytics .nav-link {
+  color: #6c757d;
+  border: none;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+}
+
+.ai-analytics .nav-link:hover {
+  color: #495057;
+  border-bottom-color: #667eea;
+}
+
+.ai-analytics .nav-link.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+  background: transparent;
+}
+
+/* Card Styling */
+.ai-analytics .card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.ai-analytics .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.ai-analytics .card-header {
+  border-radius: 12px 12px 0 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.ai-analytics .card-header h6 {
+  margin: 0;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+/* Progress Bar Styling */
+.ai-analytics .progress {
+  background-color: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ai-analytics .progress-bar {
+  transition: width 0.6s ease;
+}
+
+/* Badge Styling */
+.ai-analytics .badge {
+  padding: 0.5rem 0.75rem;
+  font-weight: 500;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.ai-analytics .badge.bg-success {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%) !important;
+}
+
+.ai-analytics .badge.bg-warning {
+  background: linear-gradient(135deg, #FFC107 0%, #FFB300 100%) !important;
+  color: #333 !important;
+}
+
+.ai-analytics .badge.bg-danger {
+  background: linear-gradient(135deg, #F44336 0%, #DA190B 100%) !important;
+}
+
+.ai-analytics .badge.bg-info {
+  background: linear-gradient(135deg, #2196F3 0%, #0B7DDA 100%) !important;
+}
+
+.ai-analytics .badge.bg-light {
+  background: #f8f9fa !important;
+  color: #495057 !important;
+  border: 1px solid #dee2e6;
+}
+
+/* Table Styling */
+.ai-analytics table {
+  margin-bottom: 0;
+}
+
+.ai-analytics table thead {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.ai-analytics table th {
+  color: #495057;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 0.75rem;
+}
+
+.ai-analytics table td {
+  padding: 0.75rem;
+  vertical-align: middle;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.ai-analytics table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Alert Styling */
+.ai-analytics .alert {
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+}
+
+.ai-analytics .alert-info {
+  background-color: #e7f3ff;
+  border-color: #b3d9ff;
+  color: #004085;
+}
+
+.ai-analytics .alert-light {
+  background-color: #fafbfc;
+  border: 1px solid #dee2e6;
+}
+
+.ai-analytics .alert i {
+  font-size: 1.1rem;
+}
+
+/* Grid Responsiveness */
+@media (max-width: 768px) {
+  .ai-analytics .nav-link {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .ai-analytics .card-body {
+    padding: 1rem;
+  }
+
+  .ai-analytics .card h2,
+  .ai-analytics .card h3 {
+    font-size: 1.5rem;
+  }
+
+  .ai-analytics .badge {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.6rem;
+  }
+}
+
+/* Animation Classes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ai-analytics .card {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Text Utilities */
+.ai-analytics .text-muted {
+  color: #6c757d !important;
+}
+
+.ai-analytics .text-success {
+  color: #28a745 !important;
+}
+
+.ai-analytics .text-primary {
+  color: #667eea !important;
+}
+
+.ai-analytics .text-warning {
+  color: #FFC107 !important;
+}
+
+.ai-analytics .text-danger {
+  color: #dc3545 !important;
+}
+
+.ai-analytics .text-info {
+  color: #17a2b8 !important;
+}
+
+/* Icon Styling */
+.ai-analytics i {
+  transition: all 0.3s ease;
+}
+
+.ai-analytics .card:hover i {
+  transform: scale(1.1);
+}
+
+/* Highlight Effects */
+.ai-analytics .fw-bold {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.ai-analytics .opacity-50 {
+  opacity: 0.5;
+}
+
+.ai-analytics .opacity-75 {
+  opacity: 0.75;
+}
+
+/* Border Styling */
+.ai-analytics .border-bottom {
+  border-bottom: 1px solid #dee2e6!;
+}
+
+.ai-analytics .border-start {
+  border-left: 4px solid !important;
+  padding-left: 1rem;
+}
+
+.ai-analytics .border-4 {
+  border-width: 4px !important;
+}
+
+/* Gradient Effects */
+.card-gradient-warning {
+  background: linear-gradient(135deg, #fff5e1 0%, #ffe0b2 100%);
+}
+
+/* Overflow Handling */
+.ai-analytics [style*="maxHeight"] {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 #f1f5f9;
+}
+
+.ai-analytics [style*="maxHeight"]::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ai-analytics [style*="maxHeight"]::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.ai-analytics [style*="maxHeight"]::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+.ai-analytics [style*="maxHeight"]::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 576px) {
+  .ai-analytics {
+    padding: 0.5rem;
+  }
+
+  .ai-analytics .card {
+    margin-bottom: 0.5rem;
+  }
+
+  .ai-analytics .badge {
+    display: inline-block;
+    margin-bottom: 0.25rem;
+  }
+
+  .ai-analytics h2 {
+    font-size: 1.5rem;
+  }
+
+  .ai-analytics h3 {
+    font-size: 1.25rem;
+  }
+}
